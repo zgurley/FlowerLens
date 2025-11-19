@@ -38,14 +38,7 @@ public class MainActivity extends AppCompatActivity implements HomeFragment.Home
                 .commit();
 
         Data.setupFlowerList(flowerList);
-        Data.setupFlowerList(flowerList);
-        Data.setupFlowerList(flowerList);
-        Data.setupFlowerList(flowerList);
-        Data.setupFlowerList(flowerList);
-        Data.setupFlowerList(flowerList);
-        Data.setupFlowerList(flowerList);
-        Data.setupFlowerList(flowerList);
-        Data.setupFlowerList(flowerList);
+
 
     }
 
