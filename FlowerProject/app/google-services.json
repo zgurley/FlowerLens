@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "439340317694",
+    "project_id": "flowerlens-4f3bb",
+    "storage_bucket": "flowerlens-4f3bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:439340317694:android:24df7986bfece136175eaf",
+        "android_client_info": {
+          "package_name": "com.example.flowerproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWTeeBy5HHMUHx3XKW_vAsLU2WKA_EmBA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

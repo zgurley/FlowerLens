@@ -19,7 +19,7 @@
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@id/textViewPredictionName"
-            app:srcCompat="@drawable/passion_flower" />
+            app:srcCompat="@drawable/f076_passion_flower" />
 
         <TextView
             android:id="@+id/textViewPredictionName"
