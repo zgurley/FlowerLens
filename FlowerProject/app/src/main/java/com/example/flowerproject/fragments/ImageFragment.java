@@ -20,12 +20,14 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
 import android.provider.MediaStore;
+import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 
 import com.example.flowerproject.databinding.ListItemFlowerBinding;
 import com.example.flowerproject.databinding.ListItemFlowerPredictionBinding;
+import com.example.flowerproject.models.Data;
 import com.example.flowerproject.models.Flower;
 import com.example.flowerproject.models.FlowerClassifier;
 import com.example.flowerproject.databinding.FragmentImageBinding;
@@ -117,6 +119,9 @@ public class ImageFragment extends Fragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
+        ArrayList flowerList = mListener.getFlowerList();
+        Log.d("TAG", "onViewCreated: " + flowerList.size());
+
         binding.buttonBack.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -175,6 +180,10 @@ public class ImageFragment extends Fragment {
 
     public interface FlowerImageListener {
         void returnToHome();
+
+        void goToFlowerDetails(Flower flower);
+
+        ArrayList getFlowerList();
 
     }
 
@@ -262,8 +271,19 @@ public class ImageFragment extends Fragment {
             }
 
             public void SetupUI(FlowerClassifier.Prediction prediction) {
+                ArrayList<Flower> searchList = mListener.getFlowerList();
+                Flower currentFlower = Data.getFlowerByName(prediction.label, searchList);
                 mBinding.textViewPredictionName.setText(prediction.label);
                 mBinding.textViewConfidence.setText(String.format("Confidence: " + "%.2f", prediction.confidence * 100) + "%");
+                Log.d("TAG", "SetupUI: " + currentFlower.toString());
+                mBinding.imageViewPrediction.setImageResource(currentFlower.getImageResourceId());
+                mBinding.getRoot().setOnClickListener(new View.OnClickListener() {
+                    @Override
+                    public void onClick(View v) {
+
+                        mListener.goToFlowerDetails(currentFlower);
+                    }
+                });
             }
         }
 
