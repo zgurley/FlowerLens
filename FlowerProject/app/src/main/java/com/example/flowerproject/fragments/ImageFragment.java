@@ -119,6 +119,10 @@ public class ImageFragment extends Fragment {
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
 
+        if (photoUri != null) {
+            binding.imageViewSearch.setImageURI(photoUri);
+        }
+
         ArrayList flowerList = mListener.getFlowerList();
         Log.d("TAG", "onViewCreated: " + flowerList.size());
 
@@ -273,7 +277,14 @@ public class ImageFragment extends Fragment {
             public void SetupUI(FlowerClassifier.Prediction prediction) {
                 ArrayList<Flower> searchList = mListener.getFlowerList();
                 Flower currentFlower = Data.getFlowerByName(prediction.label, searchList);
-                mBinding.textViewPredictionName.setText(prediction.label);
+                String label = prediction.label;
+
+                if (label != null && label.length() > 1) {
+                    label = label.substring(0,1).toUpperCase() + label.substring(1).toLowerCase();
+                } else if (label != null) {
+                    label = label.toUpperCase();
+                }
+                mBinding.textViewPredictionName.setText(label);
                 mBinding.textViewConfidence.setText(String.format("Confidence: " + "%.2f", prediction.confidence * 100) + "%");
                 Log.d("TAG", "SetupUI: " + currentFlower.toString());
                 mBinding.imageViewPrediction.setImageResource(currentFlower.getImageResourceId());

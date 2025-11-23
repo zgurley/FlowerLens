@@ -42,7 +42,6 @@ public class Data {
 
     public static Flower getFlowerByName(String name, ArrayList<Flower> searchList) {
         for (Flower f : searchList) {
-
             if (f.name.toLowerCase().equals(name)) {
                 return f;
             }
@@ -161,13 +160,13 @@ public class Data {
 
     private static void loadDescriptionsParallel(ArrayList<Flower> list) {
         int totalFlowers = list.size();
-        int numBatches = 5; // 5 parallel calls
+        int numBatches = 5;
         int batchSize = (int) Math.ceil((double) totalFlowers / numBatches);
 
-        // CountDownLatch to track when all batches complete
+
         CountDownLatch latch = new CountDownLatch(numBatches);
 
-        // Create thread pool for parallel execution
+
         ExecutorService parallelExecutor = Executors.newFixedThreadPool(numBatches);
 
         for (int i = 0; i < numBatches; i++) {
@@ -180,28 +179,28 @@ public class Data {
                     List<Flower> batch = list.subList(batchStart, batchEnd);
                     fetchDescriptionsForBatch(batch, batchNumber);
                 } finally {
-                    latch.countDown(); // Mark this batch as complete
+                    latch.countDown();
                 }
             });
         }
 
-        // Optional: Wait for all batches to complete
-        new Thread(() -> {
-            try {
-                latch.await(60, TimeUnit.SECONDS); // Wait max 60 seconds
-                Log.d("API", "All batches complete!");
-            } catch (InterruptedException e) {
-                Log.e("API", "Timeout waiting for batches", e);
-            } finally {
-                parallelExecutor.shutdown();
-            }
-        }).start();
+
+//        new Thread(() -> {
+//            try {
+//                latch.await(60, TimeUnit.SECONDS);
+//                Log.d("API", "All batches complete!");
+//            } catch (InterruptedException e) {
+//                Log.e("API", "Timeout waiting for batches", e);
+//            } finally {
+//                parallelExecutor.shutdown();
+//            }
+//        }).start();
 
         Log.d("API", "Started " + numBatches + " parallel API calls");
     }
 
     private static void fetchDescriptionsForBatch(List<Flower> batch, int batchNumber) {
-        // Build prompt for this batch
+
         StringBuilder flowerNames = new StringBuilder();
         for (Flower f : batch) {
             flowerNames.append("- ").append(f.name).append("\n");
