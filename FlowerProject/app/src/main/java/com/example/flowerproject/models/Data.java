@@ -153,7 +153,7 @@ public class Data {
         list.add(new Flower("Trumpet creeper", R.drawable.f100_trumpet_creeper, "Generating description ... Please wait"));
         list.add(new Flower("Blackberry lily", R.drawable.f101_blackberry_lily, "Generating description ... Please wait"));
 
-        loadDescriptionsParallel(list);
+//        loadDescriptionsParallel(list);
 
 
     }
@@ -183,18 +183,6 @@ public class Data {
                 }
             });
         }
-
-
-//        new Thread(() -> {
-//            try {
-//                latch.await(60, TimeUnit.SECONDS);
-//                Log.d("API", "All batches complete!");
-//            } catch (InterruptedException e) {
-//                Log.e("API", "Timeout waiting for batches", e);
-//            } finally {
-//                parallelExecutor.shutdown();
-//            }
-//        }).start();
 
         Log.d("API", "Started " + numBatches + " parallel API calls");
     }
