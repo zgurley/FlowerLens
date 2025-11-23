@@ -153,7 +153,7 @@ public class Data {
         list.add(new Flower("Trumpet creeper", R.drawable.f100_trumpet_creeper, "Generating description ... Please wait"));
         list.add(new Flower("Blackberry lily", R.drawable.f101_blackberry_lily, "Generating description ... Please wait"));
 
-//        loadDescriptionsParallel(list);
+        loadDescriptionsParallel(list);
 
 
     }

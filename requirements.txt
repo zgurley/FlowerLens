@@ -1,0 +1,6 @@
+tensorflow==2.19.0
+tensorflow-datasets==4.9.9
+numpy==2.0.2
+scikit-learn==1.6.1
+matplotlib==3.10.0
+jsonschema==2.0.9
