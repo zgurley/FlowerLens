@@ -19,13 +19,13 @@ FlowerLens is an Android application that utilizes a TensorFlow Lite model to id
 
 # Installation / Setup
 
-### 1. Requirements
+## 1. Requirements
 
 - To run the application on an external Android device, you will need an Android 10.0 or higher installed. With this you will also need the APK file for installation on your device.
 - To run the application via Android Studio, you will need Android studio version 2025.1.3+ (Narwhal+). The instructions to install the newest version of Android Studio can be found at this link - https://developer.android.com/studio/install
 - Google Colab will be required to run the .ipynb files that were used to train the model and convert it to the correct file types
 
-### 2. Required Libraries and Versions
+## 2. Required Libraries and Versions
 
 **Required for the application (Handled by the application, no action required):**
 - TensorFlow Lite 2.14.0
@@ -46,7 +46,7 @@ FlowerLens is an Android application that utilizes a TensorFlow Lite model to id
 - Scikit-Learn 1.6.1
 - MatPlotLib 3.10.0
 
-### 3. System Run Instructions
+## 3. System Run Instructions
 
 **Setup on external Android device:**
 1. Transfer the APK file to your device via email, cloud storage, or USB.
@@ -72,7 +72,7 @@ FlowerLens is an Android application that utilizes a TensorFlow Lite model to id
 6. Select any of the devices that have the google play icon next to them
 7. Select the play button (triangle) at the top of the screen
 
-### 4. Project Folder Structure
+## 4. Project Folder Structure
 
 ```
 FlowerProject/
@@ -125,7 +125,7 @@ FlowerProject/
 - `res/drawable` - This holds all of the images that we are using throughout our project
 - `res/layout` - This has all of the layout files for the different pages throughout our application
 
-### 5. Deployment Details
+## 5. Deployment Details
 
 - The FlowerLens application is deployed locally through an Android APK file. Users can install the APK directly onto their android device or run it via an Android emulator (Android Studio or Appetize.io).
 - The project does not use backend hosting for the model as the TensorFlow Lite model runs on-device. Flower descriptions and facts are generated at runtime via Firebase + Google Gemini API calls.
@@ -134,7 +134,7 @@ FlowerProject/
 - After building: `app/build/outputs/apk/debug/app-debug.apk` or `app/build/outputs/apk/release/app-release.apk`
 
 
-# 6. Model Fine Tuning and Conversion
+## 6. Model Fine Tuning and Conversion
 
 ## Re-training/ fine-tuning the model
 
