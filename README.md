@@ -135,7 +135,7 @@ FlowerProject/
 
 **APK Location:**
 - After building: `app/build/outputs/apk/debug/app-debug.apk`
-- A copy of the APK file will also be included in the submission folder for ease of access
+- A copy of the APK file will also be included in the submission folder for ease of access: `FlowerLens/app-debug.apk`
 
 
 ## 6. Model Fine Tuning and Conversion
