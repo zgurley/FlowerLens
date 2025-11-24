@@ -227,8 +227,6 @@ public class ImageFragment extends Fragment {
                         .append("%\n");
             }
 
-            // Display result
-//            binding.textViewResult.setText(resultText);
             predictionAdapter.notifyDataSetChanged();
 
         } catch (IOException e) {

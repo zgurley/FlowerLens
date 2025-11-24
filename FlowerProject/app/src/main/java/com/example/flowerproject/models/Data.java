@@ -214,7 +214,6 @@ public class Data {
                 String resultText = result.getText();
                 Log.d("API", "Batch " + batchNumber + " received response");
 
-                // Parse response - now looking for multi-line descriptions
                 String[] sections = resultText.split("\n\n");
 
                 for (String section : sections) {
