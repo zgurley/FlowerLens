@@ -86,6 +86,9 @@ FlowerProject/
 │       ├── main/
 │       │   ├── assets/
 │       │   │   ├── English_Marigold.jpg
+│       │   │   ├── Yellow_French_Marigold_Flower.jpg
+│       │   │   ├── magnus-purple-coneflower.jpg
+│       │   │   ├── redGinger.jpg
 │       │   │   ├── PassionFlower.jpg
 │       │   │   ├── Small_Red_Rose.jpg
 │       │   │   ├── Sunflower.jpg
