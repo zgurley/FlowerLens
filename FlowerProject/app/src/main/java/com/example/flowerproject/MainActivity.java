@@ -73,7 +73,7 @@ public class MainActivity extends AppCompatActivity implements HomeFragment.Home
     }
 
     private void saveImagesToGallery() {
-        String[] assetImages = {"English_Marigold.jpg", "PassionFlower.jpg", "Small_Red_Rose.jpg", "Sunflower.jpg", "water_lily.jpg"};
+        String[] assetImages = {"English_Marigold.jpg", "PassionFlower.jpg", "Small_Red_Rose.jpg", "Sunflower.jpg", "water_lily.jpg", "Yellow_French_Marigold_Flower.jpg", "Pelargonium.jpg", "magnus-purple-coneflower.jpg", "redGinger.jpg"};
 
         for (String fileName : assetImages) {
             saveAssetImageToGallery(fileName);
