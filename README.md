@@ -46,6 +46,9 @@ FlowerLens is an Android application that utilizes a TensorFlow Lite model to id
 - Scikit-Learn 1.6.1
 - MatPlotLib 3.10.0
 
+
+Model IPYNB files and downloaded dataset can be found here: https://drive.google.com/drive/folders/1pRufLrVKZnj2h-obKCNwaASWn9vsK2bH?usp=sharing
+
 ## 3. System Run Instructions
 
 **Setup on external Android device:**
