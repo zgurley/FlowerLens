@@ -131,7 +131,8 @@ FlowerProject/
 - The project does not use backend hosting for the model as the TensorFlow Lite model runs on-device. Flower descriptions and facts are generated at runtime via Firebase + Google Gemini API calls.
 
 **APK Location:**
-- After building: `app/build/outputs/apk/debug/app-debug.apk` or `app/build/outputs/apk/release/app-release.apk`
+- After building: `app/build/outputs/apk/debug/app-debug.apk`
+- A copy of the APK file will also be included in the submission folder for ease of access
 
 
 ## 6. Model Fine Tuning and Conversion
