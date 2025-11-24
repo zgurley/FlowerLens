@@ -8,7 +8,7 @@
 
 FlowerLens is an Android application that utilizes a TensorFlow Lite model to identify flowers from images and Firebase for Google Gemini generated flower descriptions and fun facts. Users can capture a photo, upload one from their gallery, or browse a full list of the flowers that are included in the app. In addition to the app, we have notebook workflows for training / fine tuning the model, converting the .keras model file to .tflite for use inside of the app, and how to evaluate the model itself with different metrics
 
-![alt text](image.png) ![alt text](image-1.png)![alt text](image-2.png)
+![alt text](ReadmeImages/image.png) ![alt text](ReadmeImages/image-1.png)![alt text](ReadmeImages/image-2.png)
 
 # Installation / Setup
 
