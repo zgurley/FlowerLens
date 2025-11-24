@@ -76,6 +76,31 @@ Model IPYNB files and downloaded dataset can be found here: https://drive.google
 7. Select the play button (triangle) at the top of the screen
 
 ## 4. Project Folder Structure
+```
+FlowerLens/
+├── .git/
+├── .ipynb_checkpoints/
+├── checkpoints/
+├── FlowerProject/
+├── logs/
+├── ModelFiles/
+├── ReadmeImages/
+├── app-debug.apk
+├── FlowerLens Final Report.pdf
+├── FlowerLensPresentation.mp4
+├── FlowerLensFinalPresentation.ppt
+├── README.md
+└── requirements.txt
+```
+**Key Directories:**
+- `FlowerProject` - Contains the source code for the application, can be imported directly into Android Studio to run
+- `ModelFiles` - Contains the .ipynb files from the training and two zip files, `FlowerLensMetrics.zip` contains the images of the metrics and a JSON file of the training history, and `FlowerLensModelSaveData.zip` which has the best models saved on it from the training process
+- `ReadmeImages` - Contains the images used in this Readme file
+- `app-debug.apk` - The APK file used to load the project inside of an emulator
+- `FlowerLensPresentation.mp4` - Final recording required for submission
+- `FlowerLensFinalPresentation.ppt` - Final presentation required for submission
+- `FlowerLens Final Report.pdf` - Final report required for submission
+
 
 ```
 FlowerProject/
